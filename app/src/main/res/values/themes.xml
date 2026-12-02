@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.MyZodiac"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Colores principales -->
+        <item name="colorPrimary">@color/colorPrincipal</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/colorSecundario</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Colores de fondo -->
+        <item name="colorSurface">@color/colorTarjeta</item>
+        <item name="colorOnSurface">@color/colorTexto</item>
+
+        <!-- Color de selección del DatePicker -->
+        <item name="colorAccent">@color/colorSecundario</item>
+        <item name="android:colorAccent">@color/colorSecundario</item>
+
+        <!-- Barra de estado -->
+        <item name="android:statusBarColor">@color/colorPrincipal</item>
+        <item name="android:navigationBarColor">@color/colorPrincipal</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+    <style name="Theme.MyZodiac" parent="Base.Theme.MyZodiac" />
+
+</resources>

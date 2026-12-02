@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">MyZodiac</string>
+    <string name="txtvInicial">Selecciona tu fecha de nacimiento</string>
+    <string name="descripcionApp">Descubre lo que los astros tienen preparado para ti.</string>
+    <string name="introduceFecha">O introduce tu fecha manualmente</string>
+    <string name="tituloDescubreSigno">Descubre tu signo zodiacal</string>
+    <string name="instruccionesFecha">Selecciona tu nacimiento en el calendario o introduce la fecha manualmente.</string>
+    <string name="fechaHint">dd/mm/aaaa</string>
+    <string name="btnCalcular">Calcular</string>
+
+    <string name="nombreAppDecorado">✦ MyZodiac ✦</string>
+    <string name="txtvZodiac">Tu signo zodiacal es: </string>
+    <string name="txtvEdad">Tienes %1$d años.</string>
+    <string name="tituloCartaAstral">✦ Tu carta astral ✦</string>
+    <string name="cartaPredeterminada">Aquí aparecerá tu carta astral</string>
+
+
+    <string name="aries">Aries</string>
+    <string name="tauro">Tauro</string>
+    <string name="geminis">Géminis</string>
+    <string name="cancer">Cáncer</string>
+    <string name="leo">Leo</string>
+    <string name="virgo">Virgo</string>
+    <string name="libra">Libra</string>
+    <string name="escorpio">Escorpio</string>
+    <string name="sagitario">Sagitario</string>
+    <string name="capricornio">Capricornio</string>
+    <string name="acuario">Acuario</string>
+    <string name="piscis">Piscis</string>
+
+    <string name="cartaAries">Aries es un signo lleno de energía, valentía y entusiasmo. Las personas nacidas bajo este signo suelen ser independientes, decididas y aventureras. En el amor son apasionadas y directas, aunque a veces pueden dejarse llevar por los impulsos. En el trabajo destacan por su iniciativa y liderazgo. Predicción: se acerca una oportunidad que te permitirá demostrar tu capacidad y comenzar algo nuevo.</string>
+    <string name="cartaTauro">Tauro se caracteriza por su paciencia, estabilidad y perseverancia. Es un signo leal, práctico y amante de la tranquilidad y los pequeños placeres de la vida. En el amor busca relaciones duraderas y sinceras. En el ámbito laboral destaca por su responsabilidad y constancia. Predicción: es un buen momento para confiar en tus decisiones y trabajar por aquello que deseas conseguir.</string>
+    <string name="cartaGeminis">Géminis es un signo curioso, comunicativo y versátil. Disfruta aprendiendo cosas nuevas, conociendo personas y viviendo experiencias diferentes. En el amor necesita complicidad, conversación y libertad. En el trabajo destaca por su creatividad y facilidad para adaptarse a los cambios. Predicción: una conversación inesperada podría abrirte las puertas a una nueva oportunidad.</string>
+    <string name="cartaCancer">Cáncer es sensible, intuitivo y protector. Da mucha importancia a la familia, las amistades y las personas que forman parte de su vida. En el amor es cariñoso y busca seguridad emocional. En el trabajo destaca por su empatía, imaginación y capacidad para ayudar a los demás. Predicción: escucha tus emociones y dedica tiempo a las personas que realmente te hacen sentir bien.</string>
+    <string name="cartaLeo">Leo es un signo generoso, creativo y lleno de confianza. Le gusta destacar, expresar sus ideas y disfrutar de la vida. En el amor es apasionado, romántico y muy entregado. En el trabajo sobresale por su liderazgo y capacidad para motivar a los demás. Predicción: tendrás la oportunidad de brillar y recibir reconocimiento por tus esfuerzos.</string>
+    <string name="cartaVirgo">Virgo destaca por su inteligencia, organización y atención al detalle. Es una persona observadora, responsable y perfeccionista, que siempre intenta mejorar lo que le rodea. En el amor valora la sinceridad y los pequeños gestos. En el trabajo sobresale por su disciplina y capacidad de análisis. Predicción: organizar tus prioridades te ayudará a alcanzar una meta importante.</string>
+    <string name="cartaLibra">Libra representa el equilibrio, la armonía y la justicia. Es un signo sociable, diplomático y amante de la belleza. En el amor busca complicidad, romanticismo y estabilidad. En el trabajo destaca por su capacidad para colaborar y resolver conflictos. Predicción: una decisión pendiente te permitirá recuperar el equilibrio y avanzar con mayor tranquilidad.</string>
+    <string name="cartaEscorpio">Escorpio es intenso, apasionado y misterioso. Tiene una personalidad fuerte, una gran intuición y una enorme capacidad para superar dificultades. En el amor busca conexiones profundas y sinceras. En el trabajo destaca por su determinación y perseverancia. Predicción: una etapa de cambios puede ayudarte a descubrir nuevas fortalezas y dejar atrás aquello que ya no necesitas.</string>
+    <string name="cartaSagitario">Sagitario es optimista, aventurero y amante de la libertad. Disfruta explorando el mundo, aprendiendo y descubriendo nuevas experiencias. En el amor necesita confianza, sinceridad y espacio personal. En el trabajo destaca por su entusiasmo y visión de futuro. Predicción: una nueva experiencia podría cambiar tu forma de ver las cosas y acercarte a un objetivo.</string>
+    <string name="cartaCapricornio">Capricornio es responsable, ambicioso y disciplinado. Es un signo práctico que trabaja con paciencia para conseguir sus objetivos. En el amor puede parecer reservado, pero demuestra su cariño mediante la lealtad y el compromiso. En el trabajo destaca por su esfuerzo y capacidad de organización. Predicción: tu constancia empezará a dar frutos si mantienes la confianza en tus capacidades.</string>
+    <string name="cartaAcuario">Acuario es independiente, original e innovador. Le gusta pensar de manera diferente, defender sus ideas y buscar nuevas formas de mejorar el mundo. En el amor valora la amistad, la confianza y la libertad. En el trabajo destaca por su creatividad y pensamiento innovador. Predicción: una idea diferente podría convertirse en el comienzo de un proyecto muy interesante.</string>
+    <string name="cartaPiscis">Piscis es un signo soñador, sensible y compasivo. Tiene una gran imaginación y suele conectar profundamente con las emociones de quienes le rodean. En el amor es romántico, atento y entregado. En el trabajo destaca por su creatividad, intuición y sensibilidad artística. Predicción: confiar en tu intuición te ayudará a encontrar el camino adecuado para alcanzar aquello que deseas.</string>
+
+    <!-- errores -->
+    <string name="fechaVacia">Introduce tu fecha de nacimiento</string>
+    <string name="errorFecha">Fecha inválida</string>
+    <string name="fechaPasada">Inserta una fecha pasada</string>
+</resources>

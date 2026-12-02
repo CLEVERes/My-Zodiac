@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores principales -->
+    <color name="colorPrincipal">#16324F</color>
+    <color name="colorSecundario">#2878A5</color>
+
+    <!-- Fondos y tarjetas -->
+    <color name="colorFondo">#EAF3F8</color>
+    <color name="colorTarjeta">#FFFFFF</color>
+
+    <!-- Detalles y textos -->
+    <color name="colorDorado">#D5B46A</color>
+    <color name="colorTexto">#243746</color>
+    <color name="colorTextoSecundario">#718596</color>
+</resources>
