@@ -6,7 +6,7 @@
     <string name="tituloDescubreSigno">Descubre tu signo zodiacal</string>
     <string name="instruccionesFecha">Selecciona tu nacimiento en el calendario o introduce la fecha manualmente.</string>
     <string name="fechaHint">dd/mm/aaaa</string>
-    <string name="btnCalcular">Calcular</string>
+    <string name="btnCalcular">Descubre tu carta astral</string>
 
     <string name="nombreAppDecorado">✦ MyZodiac ✦</string>
     <string name="txtvZodiac">Tu signo zodiacal es: </string>
